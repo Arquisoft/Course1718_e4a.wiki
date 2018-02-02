@@ -6,7 +6,7 @@ Cada tipo de usuario estará identificado por una palabra clave.
 * **Agents**: Servicio Web _REST_ que permitirá consultar y
 obtener información de los agentes, anteriormente citados, que participan en el sistema.
 
-En este repositorio nos centraremos en el desarrollo del módulo Loader.
+En este repositorio nos centraremos en el desarrollo de ambos módulos, Loader y Agents.
 
 ## Authors originales
 
