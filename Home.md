@@ -29,3 +29,4 @@ En este repositorio nos centraremos en el desarrollo de ambos módulos, Loader y
 * Antonio Payá González (UO251065)
 * Pablo Fernández Pérez (UO245015)
 * Gonzalo Collada Vázquez (UO252066)
+* Paloma Sierra Bonet (UO232919)
