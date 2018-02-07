@@ -22,7 +22,7 @@ En este repositorio nos centraremos en el desarrollo de ambos módulos, Loader y
 
 ## Authors modificacion
 
-* Pablo Amorin Triana (UO237060)
+* Pablo Amorín Triana (UO237060)
 * Hugo Perez Fernandez (UO250708)
 * Ivan Casielles Alvarez (UO251063)
 * Mirza Ojeda Vieira (UO251443)
