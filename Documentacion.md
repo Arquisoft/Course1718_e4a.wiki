@@ -107,7 +107,11 @@ JSON y las respuestas también serán en formato JSON.
 
 Al igual que el año pasado, este sistema podrá disponer de un subsistema de acceso a través de Web para actualizar la clave de cada usuario. Opcionalmente, podrán actualizarse otros campos de los usuarios.
 El formato de las invocaciones al sistema es el siguiente (obsérvese que se han modificado 2 campos respecto al año pasado):
-{"login": usuario, "password": password, "kind": tipo de agente}
+
+       { "login": Usuario,
+         "password": password,
+         "kind": tipo de agente,}
+
 En caso de que la combinación login/password/kind aparezca en la base de datos, se devolverá la siguiente
 información:
        { "name": Nombre,
