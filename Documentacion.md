@@ -326,9 +326,8 @@ A destacar:
 * Los datos intercambiados usan formato JSON.
 * Los procesos de Agent y de Loader son asíncronos.
 
->  CAMBIAR IMÁGEN
 
-![Diagrama BPMN](https://unioviedo-my.sharepoint.com/:i:/g/personal/uo251065_uniovi_es/EYvvZ83PGvNEjN03vWAArUgBeOSmJsAiglynkm77brPqdQ?e=103gZk)
+![DiagramaBPMN](./images/DiagramaFigura2.jpg)
 
 > Figura 2. Diagrama BPMN
 
