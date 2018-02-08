@@ -117,7 +117,7 @@ información:
 
        { "name": Nombre,
          "location": Coordenadas (opcional),
-         "email": Email
+         "email": Email,
          "id": identificador,
          "kind": tipo de usuario,
          "kindCode": código numérico del tipo de usuario,}
