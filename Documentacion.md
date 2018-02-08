@@ -460,7 +460,7 @@ La vista de Citizen Reader muestra el primer nivel de descripción de los compon
 
 > CAMBIAR IMÁGEN
 
-![Context view](urlImagen)
+![DiagramaBPMN](./images/LoaderPrincipal.png)
 
 >Figura 4. Vista Loader
 
