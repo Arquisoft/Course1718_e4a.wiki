@@ -114,13 +114,14 @@ El formato de las invocaciones al sistema es el siguiente (obsérvese que se han
 
 En caso de que la combinación login/password/kind aparezca en la base de datos, se devolverá la siguiente
 información:
+
        { "name": Nombre,
          "location": Coordenadas (opcional),
          "email": Email
          "id": identificador,
          "kind": tipo de usuario,
-         "kindCode": código numérico del tipo de usuario,
-}
+         "kindCode": código numérico del tipo de usuario,}
+
 El campo "kindCode" se obtiene a partir de un fichero maestro en formato CSV que se ha descrito en la sección anterior.
 
 Por ultimo se plantearán posibles ampliaciones para este módulo:
