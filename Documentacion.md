@@ -188,7 +188,6 @@ Entre sus objetivos están:
 *	Ser capaz de consultar el estado del sistema.
 *	Ser capaz de actualizar la clave de cada usuario.
 *	Ser capaz de actualizar otros campos de los usuarios.(Opcional)
-*	Ser capaz de cambiar su información en el sistema, por ejemplo, la clave (Opcional)
 
 <a name="Servicios"></a>
 ### Servicios de atención ciudadana
