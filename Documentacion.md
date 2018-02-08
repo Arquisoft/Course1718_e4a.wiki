@@ -548,9 +548,8 @@ Ver el contexto [aquí](#Contexto)
 <a name="PresentacionAgents"></a>
 ### Presentación principal
 
-> CAMBIAR IMÁGEN
 
-![Context view](urlImagen)
+![Vista Agents](./images/ImagenDiagrama.jpg)
 
 >Figura 5. Vista Agents
 
