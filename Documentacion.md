@@ -99,7 +99,7 @@ Por ultimo se plantearán posibles ampliaciones para este módulo:
 * Se puede extender el sistema para contemplar aspectos de seguridad.
 
 <a name="Agent"></a>
-### Agent 
+### Agents
  Este módulo consiste en un servicio Web REST que permitirá consultar y
 obtener información de los agentes que participan en el sistema. El servicio Web está pensado para ser
 utilizado por agentes que puedan conectarse al sistema, por lo que la entrada serán ficheros en formato
