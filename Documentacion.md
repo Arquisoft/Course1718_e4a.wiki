@@ -386,11 +386,9 @@ La vista de sistema describe los dos subsistemas en interacción, así como sus 
 <a name="PresentacionPrincipal"></a>
 #### Presentación Principal
 
-> CAMBIAR IMÁGEN
 
-![Context view](urlImagen)
+En este caso como los dos subsistemas no interaccionan más que a través de la base de datos, se carece de una vista del sistema adecuada.
 
->Figura 3. Context view
 
 <a name="CatalogoElementos"></a>
 #### Catálogo de elementos
