@@ -371,6 +371,7 @@ A continuación se muestra una tabla con la lista de escenarios identificados.
 | 12 | Sistema de Participación Ciudadana | Accede al servicio Web | Tiempo de ejecución | Agents | El sistema de Participación Ciudadana solicita información sobre un usuario pasando una combinación de usuario, contraseña y tipo | Se envía respuesta 200 OK si la combinación aparece en el sistema o error en caso contrario | **AT012** |
 | 13 | Desarrollador | Implementa el sistema | Desarrollo | Agents, Loader | Los desarrolladores pueden implementar el sistema | El sistema puede implementarse en 2 semanas | **AT013** |
 | 14 | Administrador del Sistema | Despliega el sistema | Despliegue | Loader, Agents | El sistema es desplegado en un entorno de producción | El sistema puede desplegarse en menos de una hora | **AT014** |
+| 15 | Personal de gestión de incidencias | Visualizar y gestionar las incidencias | Tiempo de ejecucion | InciDasboard | Se visualizan las propiedades de la incidencia correctamente | Visualizacion en menos de 20 segs | **AT015**|
 
 > Tabla 6. Lista de escenarios de calidad
 
