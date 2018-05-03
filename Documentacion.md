@@ -610,9 +610,9 @@ Consultar [aquí](#LoaderParser)
 
 Además, puede hacer las siguientes opciones:
 
-*	(Opcional) el subsistema que cree los emails debería implementarse de forma que permita emails o cartas en el futuro en diferentes formatos (Word, ODT, PDF, RTF, ETC.).
-*	Opcionalmente si el fichero viniera con errores, se detectarían y se enviarían los datos a un fichero de LOG para su posterior tratamiento.
-*	Opcionalmente el parser de los datos de entrada debería ser configurable para permitir datos en diferentes formatos (Excel, TXT, etc.)
+*	  (Opcional) el subsistema que cree los emails debería implementarse de forma que permita emails o cartas en el futuro en diferentes formatos (Word, ODT, PDF, RTF, ETC.).
+*	  Opcionalmente si el fichero viniera con errores, se detectarían y se enviarían los datos a un fichero de LOG para su posterior tratamiento.
+*	  Opcionalmente el parser de los datos de entrada debería ser configurable para permitir datos en diferentes formatos (Excel, TXT, etc.)
 
 ##### Agents
 
@@ -641,7 +641,7 @@ La vista de Citizen Reader muestra el primer nivel de descripción de los compon
 
 ![Vista principal de Loader](./images/LoaderPrincipal.jpg)
 
->Figura 4. Vista Loader
+> Figura 4. Vista Loader
 
 <a name="LoaderCatalogo"></a>
 ### Catálogo de elementos
@@ -649,7 +649,7 @@ La vista de Citizen Reader muestra el primer nivel de descripción de los compon
 #### Elementos
 | Elemento | Propiedades |
 |--|--|
-| Parser | Lee los datos de entrada en Excel y los transforma en un contenedor de objetos que puede ser recorrido para su inserción en la base de datos. También crea el usuario/password del ciudadano y el email usado para la comunicación. Durante el diseño y la implementación hay que partir este componente en los subcomponentes necesarios para separar todos estos servicios y hacerlo de manera que se cumplan los atributos de calidad [AT002](#AT002), [AT003](#AT003), [AT004](#AT004) y [AT007](#AT007).|
+| Parser | Lee los datos de entrada en Excel y los transforma en un contenedor de objetos que puede ser recorrido para su inserción en la base de datos. También crea el usuario/password del ciudadano y el email usado para la comunicación. Durante el diseño y la implementación hay que partir este componente en los subcomponentes necesarios para separar todos estos servicios y hacerlo de manera que se cumplan los atributos de calidad [AT002](#AT002), [AT003](#AT003), [AT004](#AT004) y [AT007](#AT007) |
 | DBUpdate | Encapsula todas las operaciones de base de datos usando interfaces para permitir el acceso a la base de datos.  |
 | ReportWritter | Recibe cadenas de información con los datos del usuario que fue imposible de dar de alta y las razones de dicho fallo y escribe un registro en un fichero de texto secuencial, indicando toda la información necesaria para poder revisar visualmente los fallos. |
 
@@ -687,13 +687,13 @@ De manera opcional si aparecen otras situaciones de error se pueden documentar u
 ##### Parser
 Introduce las listas de ciudadanos en el sistema a partir de ficheros Excel formados por filas de ciudadanos, cada una con la siguiente información (excepto la primera fila que contiene las cabeceras):
 
-* Nombre (String)
-* Apellidos (String)
-* Fecha de nacimiento (Date)
-* Email (String con un formato acorde a las convenciones de correo electrónico)
-* NIF u otro número de documento identificativo (DNI, Tarjeta de residencia, etc.), (String formado por dígitos y letras)
-* Residencia / Dirección postal (String)
-* Nacionalidad (String)
+*   Nombre (String)
+*   Apellidos (String)
+*   Fecha de nacimiento (Date)
+*   Email (String con un formato acorde a las convenciones de correo electrónico)
+*   NIF u otro número de documento identificativo (DNI, Tarjeta de residencia, etc.), (String formado por dígitos y letras)
+*   Residencia / Dirección postal (String)
+*   Nacionalidad (String)
 
 La invocación se hará mediante un programa batch ejecutado en línea de comando por el administrador del sistema. Durante la importación las listas de ciudadanos, se creará un usuario por cada ciudadano, cuyo nombre de usuario coincidirá con el correo electrónico y se generará una contraseña aleatoria. La combinación adecuada de email/contraseña permitirá al usuario entrar al sistema, acceder a su información y participar en el portal.
 Este componente también creará los emails personales comunicando al usuario que ha sido añadido al Portal de Participación Ciudadana, e informando de su clave de acceso.
@@ -704,10 +704,10 @@ Actualiza la base de datos. [Ver](#DataBase) .
 ##### ReportWriter
 Guarda en un fichero de texto la información de los errores producidos en el proceso de conversión. La información básica a guardar es:
 
-* Fecha
-* Hora
-* Fichero Excel de procedencia
-* Descripción del error (con toda la información necesaria)
+*   Fecha
+*   Hora
+*   Fichero Excel de procedencia
+*   Descripción del error (con toda la información necesaria)
 
 <a name="LoaderDiagrama"></a>
 ### Diagrama contextual
@@ -735,7 +735,7 @@ Ver el contexto [aquí](#Contexto)
 
 ![Vista Agents](./images/ImagenDiagrama.jpg)
 
->Figura 5. Vista Agents
+> Figura 5. Vista Agents
 
 <a name="CatalogoAgents"></a>
 ### Catálogo de elementos
@@ -840,7 +840,7 @@ Las decisiones que han llevado a este diseño son:
 
 ![Vista Agents](./images/InciManagerPrincipal.jpg)
 
->Figura 6. Vista InciManager
+> Figura 6. Vista InciManager
 
 <a name="CatalogoInciManager"></a>
 ### Catálogo de elementos
@@ -871,7 +871,7 @@ El componente InciProcessor, que como se ha comentado anteriormente, se encarga 
 ##### KafkaAdapter
 | Interface | Tipo | Tecnología | Propiedades |
 |--|--|--|--|
-| ProcessIncidence | Interface | Llamada a métodos  | Notifica al sistema la incidencia.|
+| ProcessIncidence | Interface | Llamada a métodos  | Notifica al sistema la incidencia |
 
 #### Comportamiento
 
