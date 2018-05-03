@@ -4,37 +4,24 @@
     * Email: paco@hotmail.com
     * Contraseña: 123456
     * Nombre: Paco Gómez
-    * Fecha de nacimiento: 08/16/1970
-    * DNI: 12345678A
-    * Dirección: Calle Uría
-    * Nacionalidad: Española
+    * Localización: -3.7339100,40.4416800
+    * Código tipo: 1
+    * Identificador: 13864928P
 
 
 * Persona 2:
     * Email: pepe@gmail.com
     * Contraseña: 123456
     * Nombre: Pepe Fernández
-    * Fecha de nacimiento: 02/23/1975
-    * DNI: 87654321B
-    * Dirección: Calle Principal
-    * Nacionalidad: Española
+    * Localización: 1.7339100,26.4416800
+    * Código tipo: 1
+    * Identificador: 87654321B
 
 
 * Persona 3:
     * Email: carmen@yahoo.com
     * Contraseña: 123456
     * Nombre: Carmen López
-    * Fecha de nacimiento: 08/16/1970
-    * DNI: 11223344C
-    * Dirección: Calle Calvo Sotelo
-    * Nacionalidad: Española
-
-
-* Persona 4:
-    * Email: isabel@gmail.com
-    * Contraseña: 123456
-    * Nombre: Isabel Rodríguez
-    * Fecha de nacimiento: 02/23/1975
-    * DNI: 22334455D
-    * Dirección: Avenida Galicia
-    * Nacionalidad: Española
+    * Localización: 5.7339100,48.4416800
+    * Código tipo: 1
+    * Identificador: 11223344C

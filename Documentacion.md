@@ -131,7 +131,8 @@ El formato de las invocaciones al sistema es el siguiente (obsérvese que se han
 
        { "login": Usuario,
          "password": password,
-         "kind": tipo de agente,}
+         "kind": tipo de agente,
+       }
 
 En caso de que la combinación login/password/kind aparezca en la base de datos, se devolverá la siguiente
 información:
@@ -141,7 +142,8 @@ información:
          "email": Email,
          "id": identificador,
          "kind": tipo de usuario,
-         "kindCode": código numérico del tipo de usuario,}
+         "kindCode": código numérico del tipo de usuario,
+        }
 
 El campo "kindCode" se obtiene a partir de un fichero maestro en formato CSV que se ha descrito en la sección anterior.
 
@@ -420,7 +422,7 @@ Los diferentes atributos de calidad son de interés para alguno de los stakehold
 | [AT017](#AT017) | X |  | X |  | X |  |  |
 | [AT018](#AT018) | X |  | X |  | X |  |  |
 | [AT019](#AT019) | X |  | X |  | X |  |  |
-| [AT020](#AT020) | X |  | X |  | X | X |  |
+| [AT020](#AT020) | X |  | X |  | X | X |  |  
 | [AT021](#AT021) | X |  |   |  |  |  | X |
 | [AT022](#AT022) | X |  |   |  |  | X |  |
 | [AT023](#AT023) | X |  |   |  |  | X | X |
@@ -468,7 +470,7 @@ La aplicación está partida en cuatro procesos:
 * [Loader](#Loader): Este módulo se encarga de cargar los datos de los agentes que podrán enviar incidencias al sistema.
 * [Agents](#Agents): Este módulo consiste en un servicio Web REST que permitirá consultar y obtener información de los agentes que participan en el sistema.
 * [InciManager](#InciManager): Este módulo tramitará las incidencias enviadas por los agentes y ademas comprobará que estos están dados de alta en el sistema así como que tengan permisos para el envio de las incidencias.
-* [InciDashboard](#InciDashboard): Este módulo se encarga de mostrar información acerca de las incidencias y permitir configurar la aplicación desde un servicio Web.
+* [InciManager](#InciManager): Este módulo tramitará las incidencias enviadas por los agentes y ademas comprobará que estos están dados de alta en el sistema así como que tengan permisos para el envio de las incidencias.
 
 Los cuatro se integran usando el sistema arquitectónico de datos compartidos.
 En el diagrama de contexto de la Figura 1, se muestran las principales interfaces de cada sistema. El subsistema DataBase es común a los modulos Loader y Agents, por tanto, hay que acordar la tecnología, el modelo de base de datos y el modo de acceso, por otra parte el modulo InciDashboard se comunicara con el modulo InciManager y esta a su vez se comunicará con Agents.
@@ -586,7 +588,6 @@ Opcionalmente se puede implementar la interface ChangeInfo que permite al usuari
 | Interfaz | Tipo | Tecnología | Propiedades |
 |--|--|--|--|
 | GetAgentInfo | Interface | Servicio Web | Este servicio se invocará a través de una petición HTTP |
-
 ##### DataBase
 | Interfaz | Tipo | Tecnología | Propiedades |
 |--|--|--|--|
@@ -739,7 +740,7 @@ Ver el contexto [aquí](#Contexto)
 | Elemento | Propiedades |
 |--|--|
 | Agents | Se accede a través de dos servicios web: GetAgent, que permite al agente acceder a sus datos en el sistema y ChangeInfo que permite al usuario cambiar su clave de acceso u (Opcional)otros datos. |
-| DBManagement | Se accede a través de dos interfaces: GetAgent, que devuelve los datos de un ciudadano en la base de datos y (opcional) UpdateInfo, para actualizar un cambio de clave en la base de datos. |
+| DBManagement | Se accede a través de dos interfaces: GetAgentInfo, que devuelve los datos de un ciudadano en la base de datos y (opcional) UpdateInfo, para actualizar un cambio de clave en la base de datos. |
 
 <a name="RelacionesAgents"></a>
 #### Relaciones
@@ -755,9 +756,10 @@ Además se podrán crear tantas interfaces como elementos a modificar o usar la 
 ##### Agents
 | Interface | Tipo | Tecnología | Propiedades |
 |--|--|--|--|
-| GetAgentInfo  | Interface | Servicio Web | Permite el acceso a los datos de un agente mediante la combinación usuario/contraseña/tipo. |
+| GetAgentInfoHTMLController | Interface | Servicio Web | Permite el acceso a los datos de un agente mediante la combinación usuario/contraseña/tipo. |
 | GetPIP | GetPIP Port |  | Hace la validación del usuario antes de pedir los datos. |
-| ChangeInfo | Interface | Servicio Web | Permite el cambio de clave u otra información a un agente mediante una combinación de datos: email/contraseña/nuevaContraseña, email/contraseña/nuevoEmail ... |
+| ChangeInfoHTMLController | Interface | Servicio Web | Permite el cambio de clave u otra información a un agente mediante una combinación de datos: email/contraseña/nuevaContraseña, email/contraseña/nuevoEmail ... |
+| ChangeInfoRESTController | Interface | Servicio Web | Permite el cambio en los datos mediante una petición REST y utilizando la combinación de email/contraseña/nuevaContraseña, email/contraseña/nuevoEmail ...  |
 | ChangeIP | Port |  | Hace la validación del usuario antes de solicitar el cambio de clave. |
 | UpdateInfo | Interface (Requerida) | Invocación a Métodos | Solicita el cambio de clave u otros campos para el usuario. |
 | UInfoR | Port |  |  |
@@ -795,10 +797,6 @@ En caso de que la combinación (email, password) aparezca en la base de datos, l
      "id": identificador,
      "kind": tipo de usuario,
      "kindCode": código numérico del tipo de usuario,
-
-
-
-
     }
 
 En caso de que la combinación (usuario, contraseña y tipo) no aparezca, la respuesta será “404 Not found”.
