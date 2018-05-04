@@ -55,7 +55,7 @@
 <a name="IntroduccionObjetivos"></a>
 ## Introducción y Objetivos
 
-El objetivo de este documento es definir la estructura de una arquitectura para gestión de incidendias que pueda ser reutilizada. Aunque el sistema aquí descrito tiene funcionalidad propia, el objetivo es que pueda integrarse como parte de un sistema general de participación de diversos agentes.
+El objetivo de este documento es definir la estructura de una arquitectura para gestión de incidencias que pueda ser reutilizada. Aunque el sistema aquí descrito tiene funcionalidad propia, el objetivo es que pueda integrarse como parte de un sistema general de participación de diversos agentes.
 La arquitectura aquí descrita forma parte del primer entregable de la asignatura *[Arquitectura del Software](http://sies.uniovi.es/ofe-pod-jsf/web/asignatura/infoAsignatura.faces)*, impartida en el grado de *Ingeniería Informática del Software*, *[Escuela de Ingeniería Informática](https://ingenieriainformatica.uniovi.es/)*, *[Universidad de Oviedo](http://www.uniovi.es/)* por los autores de este documento.
 
 El contenido de este documento se puede consultar actualizado en la wiki del proyecto, para acceder a ello [pincha](https://github.com/Arquisoft/Course1718_e4a/wiki)
@@ -77,7 +77,7 @@ La gestión de usuarios se hará siguiendo un esquema de cuatro partes como se i
 
 *   **Loader**: Este módulo se encarga de cargar los datos de los agentes que podrán enviar incidencias al sistema.
 *   **Agents**: Este módulo consiste en un servicio Web REST que permitirá consultar y obtener información de los agentes que participan en el sistema.
-*   **InciManager**: Este módulo tranmitará las incidencias enviadas por los agentes y ademas comprobara que estos están dados de alta en el sistema y tienen permisos para el envio de las incidencias.
+*   **InciManager**: Este módulo tramitará las incidencias enviadas por los agentes y además comprobará que estos están dados de alta en el sistema y tienen permisos para el envío de las incidencias.
 *   **InciDashboard**, Este módulo permitirá la visualización y gestión de las incidencias que ocurren en el sistema.
 
 <a name="Loader"></a>
