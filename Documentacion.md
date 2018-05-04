@@ -63,7 +63,7 @@ El contenido de este documento se puede consultar actualizado en la wiki del pro
 El sistema se ha descompuesto de cuatro partes:
 
 *   **[Loader](https://github.com/Arquisoft/Loader_e4a.git)**, Este módulo se encarga de cargar los datos de los agentes que podrán enviar incidencias al sistema.
-*   **[Agents](https://github.com/Arquisoft/Loader_e4a.git)**,  que consiste en un servicio Web REST que permitirá consultar y obtener información de los agentes que participan en el sistema.
+*   **[Agents](https://github.com/Arquisoft/Agents_e4a.git)**,  que consiste en un servicio Web REST que permitirá consultar y obtener información de los agentes que participan en el sistema.
 *   **[InciManager](https://github.com/Arquisoft/InciManager_e4a)** Se encargará de tramitar las incidencias que serán enviadas por los agentes. Este se comunicará con *Agents* para comprobar que los agentes dados de alta en el sistema si tienen permisos para enviar incidencias.
 *   **[InciDashboard](https://github.com/Arquisoft/InciDashboard_e4a)** Se comunica con el módulo *InciManager* para recibir las incidencias del sistema con sus propiedades, y de esta manera poder visualizarlas, gestionarlas y asignarlas a operarios.
 
