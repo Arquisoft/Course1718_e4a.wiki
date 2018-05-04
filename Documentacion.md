@@ -847,6 +847,18 @@ Las decisiones que han llevado a este diseño son:
 | [13](#E13) | [AT013](#AT013) | El API del servicio web es simple y contiene la funcionalidad mínima necesaria. La utilización del framework Spring Boot# Documentación de GestUsers: Sistema de Gestión de Usuarios.
 | [14](#E14) | [AT014](#AT014) | La utilización del framework Spring Boot facilita el despliegue. Hay varios ejemplos que muestran cómo desplegar aplicaciones basadas en Spring Boot en servidores de producción.  |
 
+
+| Escenario | Restricciones   | Justificación                                               |
+| --------- | --------------- | ----------------------------------------------------------- |
+| -         | [TC001](#TC001) | Obvio                                                       |
+| [7](#7)   | [TC002](#TC002) | Obvio                                                       |
+| -         | [TC003](#TC003) | Toda la aplicacion esta testeada mediante pruebas unitarias |
+| -         | [TC005](#TC005) |  |
+| -         | [TC006](#TC006) |  |
+| -         | [TC007](#TC007) |  |
+
+
+
 <a name="VistaInciManager"></a>
 ## InciManager
 
@@ -949,6 +961,18 @@ Las decisiones que han llevado a este diseño son:
 | [18](#E18) | [AT018](#AT018) | Restringir las incidencias que puede seguir un usuario favorece tanto a la privacidad del resto de usuarios como a la usabilidad de la aplicación, ya que un usuario solo está interesado en sus propias incidencias. |
 | [19](#E19) | [AT019](#AT019) | El uso de un Chat-bot ayuda al usuario a rellenar las incidencias de manera que facilite el uso de la aplicación. |
 | [20](#E20) | [AT020](#AT020) | Permitir notificar a los operarios por cada incidencia que se les asigne agiliza la organización y el tratamiento de estas. |
+
+
+| Escenario | Restricciones   | Justificación                                               |
+| --------- | --------------- | ----------------------------------------------------------- |
+| -         | [TC001](#TC001) | Obvio                                                       |
+| -		    | [TC002](#TC002) | Obvio                                                       |
+| -         | [TC006](#TC003) | Toda la aplicacion esta testeada mediante pruebas unitarias |
+| -         | [TC007](#TC005) |  |
+| -         | [TC008](#TC006) |  |
+| -         | [TC009](#TC007) |  |
+
+
 
 <a name="VistasInciDashboard"></a>
 ## InciDashboard
