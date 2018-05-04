@@ -723,15 +723,16 @@ Ver el contexto [aquí](#Contexto)
 <a name="LoaderJustificacion"></a>
 ### Justificación de las decisiones
 
-| Escenario | Atributos de calidad | Justificación |
-|--|--|--|
-| [2](#E2) | [AT002](#AT002) | El acceso al parser mediante un patrón Adapter garantiza un cambio rápido de parser sin tocar el código ya realizado en otras partes de la aplicación. |
-| [3](#E3) | [AT003](#AT003) | Prever una interfaz y un objeto que pueda estar vacío para el informe de errores (WriteReport) facilita la modificabilidad en caso de añadir nuevos tipos de registros posteriormente. |
-| [5](#E5) | [AT005](#AT005) | La utilización de una base de datos relacional ofrecerá un acceso eficiente a la información de los usuarios |
-| [6](#E6) | [AT006](#AT006) | Utilizar una base de datos con características de seguridad habilitadas podrá garantizar que los datos están aislados de accesos indebidos. El envío de la contraseña d manera individualizada evita que la información pueda ser leída por otros ciudadanos. |
-| [8](#E8) | [AT008](#AT008) | La utilización de una base de datos relacional con acceso mediante SQL puede permitir a los alumnos verificar que los datos han sido cargados adecuadamente |
-| [10](#E10) | [AT010](#AT010) | La utilización de una aplicación batch que pueda ser ejecutada manualmente o configurada para su ejecución automatizada es una práctica común entre los administradores de sistemas  |
-| [14](#E14) | [AT014](#AT014) | Una aplicación batch independiente puede ser ejecutada directamente sin ninguna necesidad especial para su despliegue |
+| Escenario  | Atributos de calidad | Justificación                                                                                                                                                                                                                                                 |
+| ---------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [2](#E2)   | [AT002](#AT002)      | El acceso al parser mediante un patrón Adapter garantiza un cambio rápido de parser sin tocar el código ya realizado en otras partes de la aplicación.                                                                                                        |
+| [3](#E3)   | [AT003](#AT003)      | Prever una interfaz y un objeto que pueda estar vacío para el informe de errores (WriteReport) facilita la modificabilidad en caso de añadir nuevos tipos de registros posteriormente.                                                                        |
+| [5](#E5)   | [AT005](#AT005)      | La utilización de una base de datos relacional ofrecerá un acceso eficiente a la información de los usuarios                                                                                                                                                  |
+| [6](#E6)   | [AT006](#AT006)      | Utilizar una base de datos con características de seguridad habilitadas podrá garantizar que los datos están aislados de accesos indebidos. El envío de la contraseña d manera individualizada evita que la información pueda ser leída por otros ciudadanos. |
+| [7](#E7)   | [AT007](#AT007)      | El manejo de la insercion de datos en la base de datos se delega al la tecnoligia que implemeta SpringBoot mediante Hibernate |
+| [8](#E8)   | [AT008](#AT008)      | La utilización de una base de datos relacional con acceso mediante SQL puede permitir a los alumnos verificar que los datos han sido cargados adecuadamente                                                                                                   |
+| [10](#E10) | [AT010](#AT010)      | La utilización de una aplicación batch que pueda ser ejecutada manualmente o configurada para su ejecución automatizada es una práctica común entre los administradores de sistemas                                                                           |
+| [14](#E14) | [AT014](#AT014)      | Una aplicación batch independiente puede ser ejecutada directamente sin ninguna necesidad especial para su despliegue                                                                                                                                         |
 
 | Escenario | Restricciones   | Justificación                                                                                                                                       |
 | --------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
