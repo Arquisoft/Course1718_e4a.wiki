@@ -882,20 +882,20 @@ Implementa un servicio web REST para gestionar el envio de las incidencias al si
 
 Donde <URIServicioWeb> representa la URI en la que está desplegado el servicio Web. La petición POST contiene datos JSON con la siguiente estructura:
 
-
-    { "login": usuario,
-      "password": password,
-      "name": nombre de la incidencia,
-      "description": Descripción de la incidencia,
-      "location": Localización del agente,
-      "labels": Etiquetas para categorizar las incidencias,
-      "aditionalInfo": Información adicional
-      "mapInfo" : {
-        key:value
-        key:value
-        ...
-      }
-    }
+{ 
+	"login": "13864928P", 
+	"password": "123456", 
+	"kind": "Person", 
+	"name": "nombreIncidencia2", 
+	"description": "descripcionIncidencia", 
+	"location": ["11.111111","-2.222222"], 
+	"labels": "label1,label2,label3", 
+	"moreInfo": ["adInfo1","adInfo2","adInfo3"], 
+	"properties" : { 
+		"key1":"value1", 
+		"key2":"value2" 
+	} 
+}
 
 En caso de que la combinación (email, password) aparezca en la base de datos, la respuesta será 200 OK con el cuerpo JSON de la forma:
 
